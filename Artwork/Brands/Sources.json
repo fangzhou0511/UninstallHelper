@@ -1,0 +1,363 @@
+{
+  "package": "simple-icons@13.21.0",
+  "source": "https://github.com/simple-icons/simple-icons/tree/13.21.0",
+  "icons": {
+    "1password": {
+      "title": "1Password",
+      "hex": "3B66BC",
+      "source": "https://1password.com/press",
+      "guidelines": "https://1password.com/press"
+    },
+    "adobe": {
+      "title": "Adobe",
+      "hex": "FF0000",
+      "source": "https://www.adobe.com",
+      "guidelines": "https://developer.adobe.com/developer-distribution/creative-cloud/docs/guides/branding_guidelines"
+    },
+    "adobecreativecloud": {
+      "title": "Adobe Creative Cloud",
+      "hex": "DA1F26",
+      "source": "https://www.adobe.com/creativecloud.html",
+      "guidelines": "https://developer.adobe.com/developer-distribution/creative-cloud/docs/guides/branding_guidelines"
+    },
+    "adobeillustrator": {
+      "title": "Adobe Illustrator",
+      "hex": "FF9A00",
+      "source": "https://www.adobe.com/creativecloud.html",
+      "guidelines": "https://developer.adobe.com/developer-distribution/creative-cloud/docs/guides/branding_guidelines"
+    },
+    "adobephotoshop": {
+      "title": "Adobe Photoshop",
+      "hex": "31A8FF",
+      "source": "https://www.adobe.com/creativecloud.html",
+      "guidelines": "https://developer.adobe.com/developer-distribution/creative-cloud/docs/guides/branding_guidelines"
+    },
+    "adobepremierepro": {
+      "title": "Adobe Premiere Pro",
+      "hex": "9999FF",
+      "source": "https://www.adobe.com/creativecloud.html",
+      "guidelines": "https://developer.adobe.com/developer-distribution/creative-cloud/docs/guides/branding_guidelines"
+    },
+    "alfred": {
+      "title": "Alfred",
+      "hex": "5C1F87",
+      "source": "https://www.alfredapp.com"
+    },
+    "androidstudio": {
+      "title": "Android Studio",
+      "hex": "3DDC84",
+      "source": "https://developer.android.com/studio"
+    },
+    "blender": {
+      "title": "Blender",
+      "hex": "E87D0D",
+      "source": "https://www.blender.org/about/logo",
+      "guidelines": "https://www.blender.org/about/logo"
+    },
+    "brave": {
+      "title": "Brave",
+      "hex": "FB542B",
+      "source": "https://brave.com/brave-branding-assets"
+    },
+    "claude": {
+      "title": "Claude",
+      "hex": "D97757",
+      "source": "https://claude.ai"
+    },
+    "datadog": {
+      "title": "Datadog",
+      "hex": "632CA6",
+      "source": "https://www.datadoghq.com/about/resources",
+      "guidelines": "https://www.datadoghq.com/about/resources/"
+    },
+    "discord": {
+      "title": "Discord",
+      "hex": "5865F2",
+      "source": "https://discord.com/branding",
+      "guidelines": "https://discord.com/branding"
+    },
+    "docker": {
+      "title": "Docker",
+      "hex": "2496ED",
+      "source": "https://www.docker.com/company/newsroom/media-resources"
+    },
+    "dropbox": {
+      "title": "Dropbox",
+      "hex": "0061FF",
+      "source": "https://www.dropbox.com/branding"
+    },
+    "epicgames": {
+      "title": "Epic Games",
+      "hex": "313131",
+      "source": "https://dev.epicgames.com/docs/services/en-US/EpicAccountServices/DesignGuidelines/index.html#epicgamesbrandguidelines",
+      "guidelines": "https://dev.epicgames.com/docs/services/en-US/EpicAccountServices/DesignGuidelines/index.html#epicgamesbrandguidelines"
+    },
+    "figma": {
+      "title": "Figma",
+      "hex": "F24E1E",
+      "source": "https://www.figma.com/using-the-figma-brand/",
+      "guidelines": "https://www.figma.com/using-the-figma-brand/"
+    },
+    "firefoxbrowser": {
+      "title": "Firefox Browser",
+      "hex": "FF7139",
+      "source": "https://mozilla.design/firefox/logos-usage/"
+    },
+    "github": {
+      "title": "GitHub",
+      "hex": "181717",
+      "source": "https://github.com/logos",
+      "guidelines": "https://github.com/logos"
+    },
+    "google": {
+      "title": "Google",
+      "hex": "4285F4",
+      "source": "https://partnermarketinghub.withgoogle.com",
+      "guidelines": "https://about.google/brand-resource-center/brand-elements/",
+      "aliases": {
+        "loc": {
+          "ko-KR": "구글"
+        }
+      }
+    },
+    "googlechrome": {
+      "title": "Google Chrome",
+      "hex": "4285F4",
+      "source": "https://www.google.com/chrome",
+      "guidelines": "https://partnermarketinghub.withgoogle.com/brands/chrome"
+    },
+    "googledrive": {
+      "title": "Google Drive",
+      "hex": "4285F4",
+      "source": "https://developers.google.com/drive/web/branding"
+    },
+    "intellijidea": {
+      "title": "IntelliJ IDEA",
+      "hex": "000000",
+      "source": "https://www.jetbrains.com/idea/",
+      "guidelines": "https://www.jetbrains.com/company/brand/"
+    },
+    "iterm2": {
+      "title": "iTerm2",
+      "hex": "000000",
+      "source": "https://github.com/gnachman/iTerm2/blob/6a857f3f5872eb1465ddc0dd83412015991e79ae/images/AppIcon/iTermIcon.sketch"
+    },
+    "jetbrains": {
+      "title": "JetBrains",
+      "hex": "000000",
+      "source": "https://www.jetbrains.com/company/brand/logos/",
+      "guidelines": "https://www.jetbrains.com/company/brand/"
+    },
+    "logitech": {
+      "title": "Logitech",
+      "hex": "00B8FC",
+      "source": "https://www.logitech.com/en-us/pr/library",
+      "aliases": {
+        "dup": [
+          {
+            "title": "Logicool",
+            "hex": "00BFFF",
+            "loc": {
+              "ja-JP": "ロジクール"
+            }
+          }
+        ]
+      }
+    },
+    "logitechg": {
+      "title": "Logitech G",
+      "hex": "00B8FC",
+      "source": "https://www.logitechg.com"
+    },
+    "macpaw": {
+      "title": "MacPaw",
+      "hex": "000000",
+      "source": "https://macpaw.com"
+    },
+    "neteasecloudmusic": {
+      "title": "NetEase Cloud Music",
+      "hex": "D43C33",
+      "source": "https://y.music.163.com/m",
+      "aliases": {
+        "loc": {
+          "zh-CN": "网易云音乐"
+        }
+      }
+    },
+    "notion": {
+      "title": "Notion",
+      "hex": "000000",
+      "source": "https://www.notion.so"
+    },
+    "obsidian": {
+      "title": "Obsidian",
+      "hex": "7C3AED",
+      "source": "https://obsidian.md"
+    },
+    "openai": {
+      "title": "OpenAI",
+      "hex": "412991",
+      "source": "https://openai.com/brand",
+      "guidelines": "https://openai.com/brand"
+    },
+    "openjdk": {
+      "title": "OpenJDK",
+      "hex": "000000",
+      "source": "https://hg.openjdk.java.net/duke/duke/file/ca00f100dafc/vector/Agent.svg#l1"
+    },
+    "opera": {
+      "title": "Opera",
+      "hex": "FF1B2D",
+      "source": "https://brand.opera.com/1472-2/opera-logos/",
+      "guidelines": "https://brand.opera.com"
+    },
+    "paloaltonetworks": {
+      "title": "Palo Alto Networks",
+      "hex": "F04E23",
+      "source": "https://www.paloaltonetworks.com",
+      "guidelines": "https://www.paloaltonetworks.com/company/brand"
+    },
+    "postgresql": {
+      "title": "PostgreSQL",
+      "hex": "4169E1",
+      "source": "https://wiki.postgresql.org/wiki/Logo",
+      "guidelines": "https://www.postgresql.org/about/policies/trademarks/"
+    },
+    "postman": {
+      "title": "Postman",
+      "hex": "FF6C37",
+      "source": "https://www.getpostman.com/resources/media-assets/"
+    },
+    "pycharm": {
+      "title": "PyCharm",
+      "hex": "000000",
+      "source": "https://www.jetbrains.com/company/brand/logos/",
+      "guidelines": "https://www.jetbrains.com/company/brand/"
+    },
+    "qt": {
+      "title": "Qt",
+      "hex": "41CD52",
+      "source": "https://www.qt.io",
+      "guidelines": "https://www.qt.io/brand"
+    },
+    "raycast": {
+      "title": "Raycast",
+      "hex": "FF6363",
+      "source": "https://www.raycast.com/press",
+      "guidelines": "https://www.raycast.com/press"
+    },
+    "sentry": {
+      "title": "Sentry",
+      "hex": "362D59",
+      "source": "https://sentry.io/branding/"
+    },
+    "setapp": {
+      "title": "Setapp",
+      "hex": "E6C3A5",
+      "source": "https://setapp.com"
+    },
+    "sketch": {
+      "title": "Sketch",
+      "hex": "F7B500",
+      "source": "https://www.sketch.com/about-us/#press",
+      "guidelines": "https://www.sketch.com/about-us/#press"
+    },
+    "slack": {
+      "title": "Slack",
+      "hex": "4A154B",
+      "source": "https://slack.com/brand-guidelines",
+      "guidelines": "https://slack.com/brand-guidelines"
+    },
+    "spotify": {
+      "title": "Spotify",
+      "hex": "1ED760",
+      "source": "https://developer.spotify.com/documentation/general/design-and-branding/#using-our-logo",
+      "guidelines": "https://developer.spotify.com/documentation/general/design-and-branding/#using-our-logo"
+    },
+    "steam": {
+      "title": "Steam",
+      "hex": "000000",
+      "source": "https://partner.steamgames.com/doc/marketing/branding",
+      "guidelines": "https://partner.steamgames.com/doc/marketing/branding"
+    },
+    "sublimetext": {
+      "title": "Sublime Text",
+      "hex": "FF9800",
+      "source": "https://www.sublimetext.com"
+    },
+    "swift": {
+      "title": "Swift",
+      "hex": "F05138",
+      "source": "https://developer.apple.com/swift/resources/",
+      "guidelines": "https://developer.apple.com/swift/resources/"
+    },
+    "telegram": {
+      "title": "Telegram",
+      "hex": "26A5E4",
+      "source": "https://telegram.org/tour/screenshots"
+    },
+    "tencentqq": {
+      "title": "Tencent QQ",
+      "hex": "1EBAFC",
+      "source": "https://en.wikipedia.org/wiki/File:Tencent_QQ.svg",
+      "guidelines": "https://qq.design/brand/BrandDesign/Logo"
+    },
+    "thunderbird": {
+      "title": "Thunderbird",
+      "hex": "0A84FF",
+      "source": "https://design.thunderbird.net/resources/logo"
+    },
+    "twitch": {
+      "title": "Twitch",
+      "hex": "9146FF",
+      "source": "https://brand.twitch.tv",
+      "guidelines": "https://brand.twitch.tv"
+    },
+    "unity": {
+      "title": "Unity",
+      "hex": "FFFFFF",
+      "source": "https://brand.unity.com",
+      "guidelines": "https://brand.unity.com"
+    },
+    "unrealengine": {
+      "title": "Unreal Engine",
+      "hex": "0E1128",
+      "source": "https://www.unrealengine.com/en-US/branding",
+      "guidelines": "https://www.unrealengine.com/en-US/branding"
+    },
+    "vlcmediaplayer": {
+      "title": "VLC media player",
+      "hex": "FF8800",
+      "source": "https://code.videolan.org/videolan/vlc/-/blob/1ce7f686ee17a028d2d79627ae69f22d905f2e23/extras/package/macosx/asset_sources/vlc_app_icon.svg"
+    },
+    "webstorm": {
+      "title": "WebStorm",
+      "hex": "000000",
+      "source": "https://www.jetbrains.com/company/brand/logos",
+      "guidelines": "https://www.jetbrains.com/company/brand"
+    },
+    "wechat": {
+      "title": "WeChat",
+      "hex": "07C160",
+      "source": "https://wechat.design/tool/brand",
+      "guidelines": "https://wechat.design/brand/main-brand"
+    },
+    "whatsapp": {
+      "title": "WhatsApp",
+      "hex": "25D366",
+      "source": "https://about.meta.com/brand/resources/whatsapp/whatsapp-brand",
+      "guidelines": "https://about.meta.com/brand/resources/whatsapp/whatsapp-brand"
+    },
+    "wireshark": {
+      "title": "Wireshark",
+      "hex": "1679A7",
+      "source": "https://gitlab.com/wanduow/wireshark/-/blob/cd5539b0f76975474869984a9d2f0fce29d5c21e/image/wsicon.svg"
+    },
+    "zoom": {
+      "title": "Zoom",
+      "hex": "0B5CFF",
+      "source": "https://brand.zoom.us/media-library/",
+      "guidelines": "https://brand.zoom.us/usage-legal/"
+    }
+  }
+}
