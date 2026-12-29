@@ -2,6 +2,17 @@
 
 查看 Mac 磁盘占用，卸载应用并检查残留文件，支持备份与还原。
 
+**[下载 macOS 通用版（DMG）](https://github.com/fangzhou0511/UninstallHelper/releases/latest/download/UninstallHelper-macOS-Universal.dmg)** · [版本说明与 SHA-256](https://github.com/fangzhou0511/UninstallHelper/releases/latest)
+
+支持 Apple 芯片和 Intel Mac，需 macOS 14.0 或更高版本。打开 DMG，将「卸载助手」拖到 Applications，然后从「应用程序」启动。
+
+<details>
+<summary>首次打开提示无法验证开发者？</summary>
+
+此版本使用本地临时签名，未经 Apple 公证。请先核对来源和下载文件的 SHA-256。确认可信后，可按 [Apple 官方说明](https://support.apple.com/zh-cn/102445) 在「系统设置 → 隐私与安全性」中选择「仍要打开」。
+
+</details>
+
 <p align="center">
   <img src="docs/images/overview.png" alt="卸载助手 · 空间概览" width="840">
 </p>
